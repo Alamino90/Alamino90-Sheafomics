@@ -1,0 +1,29 @@
+{
+  "_comment": "SHA-256 of the core modules (src/sheafomics/*.py); tests/test_viz_architecture.py fails when one of them changes.",
+  "files": {
+    "__init__.py": "37e04ab646ce564a715eb40150a361a8b555af03f66799a74b220e7b17f0ceda",
+    "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "baselines.py": "60d49ccfd02e1b8433a8d459cbebd23322c71944662825ccd12ab809459c8a90",
+    "cli.py": "2b446ee2a61b0b94d166bf54f0c73b4db1bc4b5d05f8751fba5a9df20418a546",
+    "cohomology.py": "f5b12b5ec1d67e369224f46048982a646e0e459ff35c77f9b45a0a7bee1f2b57",
+    "compare.py": "4ddf929c7fd37e601b7c1b438c1a6cfc0f683d29d7f78823ce2fb0aad60006d9",
+    "config.py": "8e2029539274ba046a593751efd669042d2f06b05ab9affe7bfa7e9af1cbe20d",
+    "corr.py": "76cfddf2d348807cb569777118672a359f464eca22409915677b99f6a5244e05",
+    "data.py": "7373a30b1b3c2c44654c3b46b1d59f3e9f33335e9d659a159c1d10bf5a14c916",
+    "diagnostics.py": "0472e6a6910cad55987ca6427a844c9c9c968a972ba00dc6c57f284e49805d53",
+    "graph.py": "ca65bc68990ccf5d07e77b0677ce292d2519cd0925d70f11df14d04a148d6a06",
+    "io.py": "b7b165699220833d63f2d1477df45a40718eab01fd08955a16c5c82d08e24fa4",
+    "maps.py": "2a0c23164e2c04f52c90a1096cdfe0dc10cae619eded84793a38bb5037ce179b",
+    "mapsheaf.py": "363fb6ccdd80d32bc37932a735a1b4547dddbd224a7a974a7afa00b014ecb5c8",
+    "modules.py": "7c06676a7d5da8c1ec8b9c575dc15eccb23dcd4df0bc37f7220c0b14bb43fff9",
+    "multi.py": "3977c09704fb82e9f6ef1c7019954413cba36697d2de82810708579bc6b17c6d",
+    "normalise.py": "5b02a1a8e29ce6616e3b063d219ef43742ef59669ce9985e038d573a31d994b5",
+    "report.py": "17757bf5e8ccf57b708243ead3a9ef6f8708be1c14ad99337270bcf039b4ef73",
+    "scan.py": "f5268948e3803c9f66fe9ea47bcaa726691c7a2df829da27bf780f17440d47eb",
+    "sheaf.py": "baa35ec6e14d159e5cd7edd5b44faa85d7a6e6586f117f1109d9f284c6ac51c9",
+    "simulate.py": "2dc14a08f47998b730f3a435ed98dc42e80f03cc5da4997728afcbdfcf864daf",
+    "stats.py": "927240096b59c63f5e614702957b82b89fc10cd3d1398d1fa16af8ef924d2fba",
+    "templates.py": "069a2534e4d7803aad3e339df6400a521afdc8a94338bd99b3788a17002bf93e",
+    "topology.py": "7869a54107682432e9cf9a3a968f4496d9059b2bcc009eca2ac0a1354f919a44"
+  }
+}
