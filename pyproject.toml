@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Graph and sheaf Laplacians for multi-layer gene networks"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = { text = "Apache 2.0" }
 authors = [{ name = "Alamin Mustafa", email = "Alamin900005@gmail.com" }]
 dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.5"]
 keywords = ["sheaf Laplacian", "graph Laplacian", "gene network", "multi-omics", "visualization"]
