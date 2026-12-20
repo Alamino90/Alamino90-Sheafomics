@@ -1,0 +1,66 @@
+{
+  "dataset": "SYNTHETIC stand-in (sheafomics.simulate_apoptosis + simulate_module_study)",
+  "synthetic_stand_in": true,
+  "versions": {
+    "python": "3.12.3",
+    "sheafomics": "1.0.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6"
+  },
+  "parameters": {
+    "reference": "Normal",
+    "n_perm": 1000,
+    "seed": 0,
+    "q": 0.05,
+    "design": "central_dogma with a prior edge table",
+    "standardise": "z",
+    "weight_rule": "abs",
+    "center": true,
+    "corr": "pearson",
+    "n_relations": 24,
+    "n_coordinates": 17,
+    "n_ref": 60,
+    "n_other": 60
+  },
+  "preparation_log": [
+    "samples: 120 in the sample table, 120 kept (present in every layer)",
+    "coordinates dropped (no edge, or constant): 0"
+  ],
+  "input_sha256": {
+    "rna.csv": "d46674e4a8a8a271ddcc2437af35ee4c7e758e5c9751c08ddbd8ee3fc32597cc",
+    "prot.csv": "b9da521881514ebbc02294e465a0e600dc2ad5ee7b67a2ab78371e52395f37df",
+    "cnv.csv": "bffad9e84f37a0440942a875b4f3e481d60f1413726bf27a792b67b97782d700",
+    "meth.csv": "e7b46be22259b2c62b799c0d26c673944f77f4206ff2b6e22c28e66ecf8367ee",
+    "samples.csv": "3a9c60fc2997331cd06e5eee25be0d523ae39b911fa4dbdfc4fe447b7e00ef11",
+    "edges.csv": "d00e38299aaa2cd7d4c8feaed0698ad92ed28296a0ecbb8559c6ba8665dbcfdd"
+  },
+  "global_tests": [
+    {
+      "statistic": "trace",
+      "reference": 23.852077,
+      "other": 25.038057,
+      "difference (other - reference)": 1.18598,
+      "p": 0.553447
+    },
+    {
+      "statistic": "gap (smallest non-zero eigenvalue)",
+      "reference": 0.079506,
+      "other": 0.056545,
+      "difference (other - reference)": -0.022962,
+      "p": 0.715285
+    },
+    {
+      "statistic": "Frobenius distance",
+      "reference": NaN,
+      "other": NaN,
+      "difference (other - reference)": 2.624734,
+      "p": 0.002997
+    }
+  ],
+  "relations_flagged": [
+    "TP53: CNV->RNA",
+    "BAX: RNA->PROT",
+    "CASP8: METH->RNA",
+    "MCL1: CNV->RNA"
+  ]
+}

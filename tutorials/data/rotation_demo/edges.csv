@@ -1,0 +1,6 @@
+source,target,sign
+G1,G2,1
+G2,G3,1
+G3,G4,1
+G4,G5,1
+G5,G6,1

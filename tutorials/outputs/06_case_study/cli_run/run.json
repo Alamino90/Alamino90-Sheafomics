@@ -1,0 +1,117 @@
+{
+  "sheafomics": "1.0.0",
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "params": {
+    "rule": "abs",
+    "corr": "pearson",
+    "n_perm": 500,
+    "seed": 0,
+    "relation_tests": true,
+    "center": true,
+    "sparse": false,
+    "maps_estimated": false,
+    "n_relations": 24,
+    "n_coordinates": 17,
+    "n_ref": 60,
+    "n_other": 60
+  },
+  "config": {
+    "data": {
+      "genes_in": "auto",
+      "group_column": "group",
+      "id_column": "id",
+      "on_missing_node": "error",
+      "layers": {
+        "RNA": "rna.csv",
+        "PROT": "prot.csv",
+        "CNV": "cnv.csv",
+        "METH": "meth.csv"
+      },
+      "samples": "samples.csv"
+    },
+    "edges": "edges.csv",
+    "template": "central_dogma",
+    "template_options": {
+      "within": [
+        [
+          "CNV",
+          "RNA",
+          1
+        ],
+        [
+          "METH",
+          "RNA",
+          -1
+        ],
+        [
+          "RNA",
+          "PROT",
+          1
+        ]
+      ],
+      "shared": [
+        "RNA",
+        "PROT"
+      ]
+    },
+    "weights": {
+      "rule": "abs",
+      "corr": "pearson",
+      "standardise": "z"
+    },
+    "compare": {
+      "reference": "Normal",
+      "permutations": 500,
+      "seed": 0,
+      "relation_tests": true,
+      "center": true
+    },
+    "output": "results",
+    "scan": {
+      "layer": null,
+      "method": "spearman",
+      "rule": "abs",
+      "densities": [
+        0.02,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.3
+      ],
+      "metrics": [
+        "gap",
+        "trace",
+        "components"
+      ],
+      "permutations": 200,
+      "seed": 0,
+      "loops": false,
+      "reference": null,
+      "center": true
+    },
+    "modules": {
+      "layer": null,
+      "method": "tom",
+      "n_modules": null,
+      "power": 6.0,
+      "min_size": 5,
+      "corr": "pearson",
+      "trait_method": "pearson"
+    }
+  },
+  "inputs_sha256": {
+    "/home/claude/work/sheafomics/tutorials/data/apoptosis_demo/rna.csv": "d46674e4a8a8a271ddcc2437af35ee4c7e758e5c9751c08ddbd8ee3fc32597cc",
+    "/home/claude/work/sheafomics/tutorials/data/apoptosis_demo/prot.csv": "b9da521881514ebbc02294e465a0e600dc2ad5ee7b67a2ab78371e52395f37df",
+    "/home/claude/work/sheafomics/tutorials/data/apoptosis_demo/cnv.csv": "bffad9e84f37a0440942a875b4f3e481d60f1413726bf27a792b67b97782d700",
+    "/home/claude/work/sheafomics/tutorials/data/apoptosis_demo/meth.csv": "e7b46be22259b2c62b799c0d26c673944f77f4206ff2b6e22c28e66ecf8367ee",
+    "/home/claude/work/sheafomics/tutorials/data/apoptosis_demo/samples.csv": "3a9c60fc2997331cd06e5eee25be0d523ae39b911fa4dbdfc4fe447b7e00ef11",
+    "/home/claude/work/sheafomics/tutorials/data/apoptosis_demo/edges.csv": "d00e38299aaa2cd7d4c8feaed0698ad92ed28296a0ecbb8559c6ba8665dbcfdd"
+  },
+  "data_checks": [
+    "the spread of many coordinates differs between the groups (90th percentile of the SD ratio 6.9); consider compare.center = 'standardise' (calibrated under variance changes; costs a little relation-level power)"
+  ]
+}

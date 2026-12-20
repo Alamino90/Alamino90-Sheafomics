@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheafomics"
+version = "1.0.0"
+description = "Graph and sheaf Laplacians for multi-layer gene networks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Alamin Mustafa", email = "Alamin900005@gmail.com" }]
+dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.5"]
+keywords = ["sheaf Laplacian", "graph Laplacian", "gene network", "multi-omics", "visualization"]
+
+[project.urls]
+Author = "https://orcid.org/0000-0003-1129-6284"
+
+[project.optional-dependencies]
+# Visualisation (sheafomics.viz) is optional: the analytical core never imports Matplotlib or Plotly.
+plot = ["matplotlib>=3.6"]                 # static figures (sheafomics.viz, sheafomics.report)
+plotly = ["plotly>=5.15"]                  # interactive figures (sheafomics.viz)
+viz = ["matplotlib>=3.6", "plotly>=5.15"]  # both
+yaml = ["pyyaml>=6"]
+all = ["matplotlib>=3.6", "plotly>=5.15", "pyyaml>=6", "networkx>=2.8"]
+networkx = ["networkx>=2.8"]
+test = ["pytest>=7"]
+dev = ["pytest>=7", "ruff>=0.5", "build>=1.0", "twine>=5"]
+
+[project.scripts]
+sheafomics = "sheafomics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py39"
+extend-exclude = ["build", "dist", "tutorials/tools/nb_src", "tutorials/notebooks"]   # notebook cells: late imports, bare last expressions
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = [
+    "E702",   # short `a; b` statements are used on purpose
+    "E741",   # single-letter names (l, O) follow the notation of the paper
+    "B905",   # zip(strict=...) needs Python 3.10; the package supports 3.9
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tutorials/examples/*" = ["E402"]   # the plotting backend is selected before the imports

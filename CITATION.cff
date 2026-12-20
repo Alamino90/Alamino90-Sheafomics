@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SheafOmics: graph and sheaf Laplacians for multi-layer gene networks"
+version: 1.0.0
+license: Apache License 2.0
+authors:
+  - family-names: Mustafa
+    given-names: Alamin
+    affiliation: "Al-Neelain University, Faculty of Medicine"
+    orcid: "https://orcid.org/0000-0003-1129-6284"
+    email: "Alamin900005@gmail.com"
+keywords: [sheaf Laplacian, graph Laplacian, gene network, multi-omics, visualization]

@@ -1,0 +1,26 @@
+{
+  "data": {
+    "layers": {
+      "RNA": "rna.csv",
+      "PROT": "prot.csv",
+      "CNV": "cnv.csv",
+      "METH": "meth.csv"
+    },
+    "samples": "samples.csv",
+    "genes_in": "auto"
+  },
+  "edges": "edges.csv",
+  "template": "central_dogma",
+  "weights": {
+    "rule": "abs",
+    "corr": "pearson",
+    "standardise": "z"
+  },
+  "compare": {
+    "reference": "Normal",
+    "permutations": 200,
+    "seed": 0,
+    "relation_tests": true
+  },
+  "output": "results"
+}

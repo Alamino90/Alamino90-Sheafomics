@@ -1,0 +1,12 @@
+# core (statistics and tables)
+numpy>=1.22
+scipy>=1.8
+pandas>=1.5
+# figures used by the tutorials
+matplotlib>=3.6
+# optional: interactive figures, YAML configs, networkx helpers
+# plotly>=5.15
+# pyyaml>=6
+# networkx>=2.8
+# to open the notebooks
+# jupyterlab
